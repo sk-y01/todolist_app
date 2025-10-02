@@ -1,0 +1,20 @@
+.TodoEditor {
+  h4 { font-weight: 500; font-size: 1.8rem; }
+  .editor_wrapper {
+    width: 100%; display: flex; gap: 10px; margin-top: 10px;
+    input {
+      flex: 1; box-sizing: border-box; border: 1px solid rgb(220, 220, 220);
+      border-radius: 5px; padding: 15px; box-shadow: 1px 1px 5px gray;
+      &:focus {
+        outline: none; border: 1px solid gray; box-shadow: 0px 0px 2px inset 1px 1px 3px gray; transition: .5s;
+        /* 입체감을 주려면 그림자를 주면 됨 input에 그림자를 주고 focus시에 안쪽으로 그림자 주기 */
+      }
+      &+button { // 인접요소로
+        cursor: pointer; width: 80px; border: none; background-color: #1f93ff; color: #fff; border-radius: 5px;  box-shadow: 1px 1px 5px gray; transition: .5s;
+        &:hover {
+          box-shadow: 0 0 2px, inset 1px 1px 3px rgb(61, 62, 52);
+        }
+      }
+    }
+  }
+}
